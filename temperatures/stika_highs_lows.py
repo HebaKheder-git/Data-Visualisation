@@ -38,5 +38,5 @@ ax.tick_params(axis = 'both' , which = 'major' , labelsize = 10)
 
 fig.autofmt_xdate()
 
-plt.savefig('stika_highs&lows_daytoday_for_a_year(shaded_area_in_between).png')
+#plt.savefig('temperatures/stika_highs&lows_daytoday_for_a_year(shaded_area_in_between).png')
 plt.show()

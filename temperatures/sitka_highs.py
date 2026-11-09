@@ -35,5 +35,5 @@ ax.tick_params(axis = 'both' , which = 'major' , labelsize = 10)
 
 fig.autofmt_xdate()
 
-plt.savefig('stika_highs_daytoday_for_a_year.png')
+#plt.savefig('temperatures/stika_highs_daytoday_for_a_year.png')
 plt.show()

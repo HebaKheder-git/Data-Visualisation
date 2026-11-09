@@ -13,5 +13,5 @@ ax.set_xlabel('x values')
 ax.set_ylabel('y values')
 #set the range foreach axis
 ax.axis([0 , 1100 , 0 , 1100000])
-plt.savefig('squar plot.png' , bbox_inches = 'tight')
+#plt.savefig('"simple visualisations"/square plot.png' , bbox_inches = 'tight')
 plt.show()

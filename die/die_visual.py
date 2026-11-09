@@ -30,4 +30,4 @@ data = [Bar(x = x_values , y = frequencies)]
 x_axis_config = {'title' : 'Result' , 'dtick' : 1}
 y_axis_config = {'title' : 'result frequency'}
 my_layout = Layout(title = 'Showing the result frequencies of rolling two dice, one 6-sided and the other 10-sided 50,000 times' , xaxis = x_axis_config , yaxis = y_axis_config)
-offline.plot({'data': data , 'layout' : my_layout} , filename = 'two_6D10D.html')
+offline.plot({'data': data , 'layout' : my_layout} , filename = 'die/two_6D10D.html')
