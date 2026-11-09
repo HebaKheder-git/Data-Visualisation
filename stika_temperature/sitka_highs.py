@@ -1,7 +1,8 @@
 import csv
 import matplotlib.pyplot as plt
+from datetime import datetime
 
-filename = "data/sitka_weather_07-2018_simple.csv"
+filename = "data/sitka_weather_2018_simple.csv"
 with open(filename) as f:
     reader = csv.reader(f)
     header_row = next(reader)
@@ -11,22 +12,28 @@ with open(filename) as f:
 
     #get high tempratures from this file
     highs = []
+    dates = []
     for row in reader:
         high = int(row[5])
         highs.append(high)
+        date = datetime.strptime(row[2] , "%Y-%m-%d")
+        dates.append(date)
 
     print(highs)
+    print(dates)
 
 #visualising data (plot high temprature)
 plt.style.use('classic')
 fig , ax = plt.subplots()
-ax.plot(highs , c = 'red')
+ax.plot(dates , highs , c = 'orange')
 
 #format plot
-ax.set_title("Daily high tempratures. July 2018, Stika" , fontsize = 14)
-ax.set_xlabel("" , fontsize = 12)
+ax.set_title("Daily high tempratures, 2018, Stika" , fontsize = 14)
+ax.set_xlabel("Date" , fontsize = 12)
 ax.set_ylabel("Temprature(F)" , fontsize = 12)
 ax.tick_params(axis = 'both' , which = 'major' , labelsize = 10)
 
-plt.savefig('stika_highs.png')
+fig.autofmt_xdate()
+
+plt.savefig('stika_highs_daytoday_for_a_year.png')
 plt.show()

@@ -1,5 +1,5 @@
 import matplotlib.pyplot as plt
-from random_walk import RandomWalk
+from random_walk.random_walk import RandomWalk
 while True:
     rw = RandomWalk(50000)
     rw.fill_walk()
